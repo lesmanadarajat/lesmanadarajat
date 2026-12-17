@@ -107,6 +107,16 @@ $$ \hat{\theta} = \arg\min_{\theta} \; \mathbb{E}_{(x,y)\sim\mathcal{D}}\Big[\,\
 </div>
 
 <br/>
+<h2 align="center">🏆 Certifications</h2>
+
+<div align="center">
+  <a href="assets/sertifikat-python-data-ai.png">
+    <img src="assets/sertifikat-python-data-ai.png" width="70%" alt="Sertifikat Python untuk Data & AI Modern - Zenera" />
+  </a>
+  <p><b>Python untuk Data & AI Modern</b><br/>Zenera • 29 November 2026</p>
+</div>
+
+<br/>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
