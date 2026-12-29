@@ -118,7 +118,7 @@ $$ \hat{\theta} = \arg\min_{\theta} \; \mathbb{E}_{(x,y)\sim\mathcal{D}}\Big[\,\
 
 <br/>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<!-- <h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=lesmanadarajat&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github" height="180em" alt="GitHub Stats" />
@@ -137,7 +137,7 @@ $$ \hat{\theta} = \arg\min_{\theta} \; \mathbb{E}_{(x,y)\sim\mathcal{D}}\Big[\,\
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=lesmanadarajat&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="95%" alt="Activity Graph" />
 </div>
 
-<br/>
+<br/> -->
 
 <h2 align="center">🐍 My Contributions Get Eaten</h2>
 
